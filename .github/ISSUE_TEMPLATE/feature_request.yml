@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest an improvement for learners, teachers, or parents
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SignSteps is sign-first and zero-sound-dependency by design, and all
+        webcam video stays on the child's device. Ideas that keep those
+        guarantees are especially welcome. Note: the current model recognises
+        ASL fingerspelling; ISL support is a known future goal (see README).
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is this for?
+      options:
+        - Deaf / hard-of-hearing learners
+        - Teachers
+        - Parents / caregivers
+        - Developers / contributors
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the situation today and what is hard or impossible.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should it work? Sketches or examples from other learning tools help.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility considerations
+      description: Does it rely on sound, colour alone, timing/countdowns, or reading level? How would a DHH child aged 7-12 use it?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
