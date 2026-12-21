@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in SignSteps is not working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve SignSteps. **Please do not attach photos or
+        videos of children, real names, or webcam recordings** - describe what
+        happened in words, or use an adult hand / synthetic example if a visual
+        is essential.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of SignSteps?
+      options:
+        - Sign-a-Word practice (webcam recognition)
+        - Teacher lesson generator / review
+        - Adaptive practice / progress view
+        - Backend API (FastAPI)
+        - Setup / installation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong? For recognition issues, note the letter/word and your hold-time and confidence settings.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Set hold time to ...
+        3. Sign the letter ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser + version, OS, Node/Python versions if running locally, camera used.
+      placeholder: "Chrome 131, macOS, Node 22, Python 3.12"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked existing issues for the same problem
+          required: true
+        - label: This report contains no photos/videos of children or personal data
+          required: true
